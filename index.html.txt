@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CY - FiveM Server</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: white;
+      color: #111;
+    }
+    .banner {
+      background: #e60000;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+    header {
+      background: #000;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      color: white;
+      margin: 0;
+      font-size: 2rem;
+    }
+    nav {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 0;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #ff0000;
+    }
+    main {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    h2 {
+      border-bottom: 2px solid black;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="banner">VIP účet bude brzy k dispozici zdarma na 3 dny!</div>
+
+  <header>
+    <h1>CY</h1>
+  </header>
+
+  <nav>
+    <a href="#">Pravidla</a>
+    <a href="#">VIP</a>
+    <a href="#">Kontakt</a>
+    <a href="#">Discord</a>
+    <a href="#">Scripty</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Pravidla</h2>
+      <p>[Zde budou pravidla serveru]</p>
+    </section>
+    <section>
+      <h2>VIP Výhody</h2>
+      <p>[Informace o VIP balíčcích a odkazy]</p>
+    </section>
+    <section>
+      <h2>Kontakt</h2>
+      <p>[Zde budou kontaktní informace]</p>
+    </section>
+    <section>
+      <h2>Discord</h2>
+      <p>[Odkaz na váš Discord server]</p>
+    </section>
+    <section>
+      <h2>Scripty</h2>
+      <p>[Zde můžeš popsat nebo odkazovat na scripty na serveru]</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 CY FiveM Server | Všechna práva vyhrazena
+  </footer>
+
+</body>
+</html>
